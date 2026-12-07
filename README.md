@@ -49,7 +49,7 @@ Name          : Tanmay Mangal
 Role          : Computer Science Student + Software Development Engineer (SDE)
 Total Commits : 5,250+ Real Engineering Commits across 18 Public Repositories
 Contributions : 5,364+ Contributions (Past Year)
-Streak Range  : May 7, 2026 – December 6, 2026 (214-Day Continuous Streak)
+Streak Range  : May 7, 2026 – December 7, 2026 (215-Day Continuous Streak)
 Core Stack    : C++, Python, TypeScript, Java (Spring Boot), Next.js 15, FastAPI, PostgreSQL
 Location      : India
 GitHub        : https://github.com/tanmay-alpha
